@@ -1,0 +1,2 @@
+Model,Accuracy (%),Precision (%),Sensitivity (%),Specificity (%),F1 Score (%),ROC-AUC,True Negative,False Positive,False Negative,True Positive
+DenseNet121,78.75,84.84848484848484,70.0,87.5,76.71232876712328,0.8525,35,5,12,28
